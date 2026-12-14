@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Notification</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    a {
+      color: #F9956B;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f4f4;padding:20px 0;">
+    <tr>
+      <td align="center">
+
+        <table width="600" cellpadding="0" cellspacing="0" border="0" style="background-color:#ffffff;">
+
+          <!-- Banner Image -->
+          <tr>
+            <td>
+              <img
+                src="{banner_image_url}"
+                alt="Notification Banner"
+                width="600"
+                style="display:block;width:100%;height:auto;"
+              >
+            </td>
+          </tr>
+
+          <!-- Main Content -->
+          <tr>
+            <td style="padding:20px 30px;font-size:16px;line-height:1.6;color:#333;">
+              <p>Dear <strong>{name}</strong>,</p>
+              <p>You've been added as a {role} on the Co-operative super admin portal.</p>
+              <p>Use the link below to create your password. You'll use this password to log in to the portal.</p>
+                <p style="text-align:left;margin:20px 0;">
+                <a href="{reset_password_link}">
+                  password reset link
+                </a>
+              </p>
+              <p> If you need any assistance or have questions, 
+                please contact us at <span style="color: #F9956B;">{coop_support_phone}</span>, or 
+                email <span style="color: #F9956B;">{coop_support_email}</span>. We are always happy to help.
+               </p>
+              <p>Best regards,<br>Parkway Projects</p>
+
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="padding:20px 30px;border-top:1px solid #ddd;font-size:12px;color:#777;">
+
+              <!-- Logo + Social Icons -->
+              <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:15px 0;">
+                <tr>
+                  <td align="left" style="vertical-align:middle;">
+                    <img
+                      src="{baseurl}/storage/email_assets/parkwaylogo.png"
+                      alt="Parkway Wallet"
+                      width="110"
+                      style="display:block;height:auto;"
+                    >
+                  </td>
+
+                  <td align="right" style="vertical-align:middle;">
+                    <a href="https://twitter.com/ParkwayNG" style="margin:0 5px;display:inline-block;">
+                      <img src="{baseurl}/storage/email_assets/x.png" width="18" height="18" alt="X">
+                    </a>
+                    <a href="https://www.facebook.com/parkwayng" style="margin:0 5px;display:inline-block;">
+                      <img src="{baseurl}/storage/email_assets/facebook.png" width="18" height="18" alt="Facebook">
+                    </a>
+                    <a href="https://www.instagram.com/parkway.ng" style="margin:0 5px;display:inline-block;">
+                      <img src="{baseurl}/storage/email_assets/instagram.png" width="18" height="18" alt="Instagram">
+                    </a>
+                    <a href="https://www.linkedin.com/company/parkwayng" style="margin:0 5px;display:inline-block;">
+                      <img src="{baseurl}/storage/email_assets/linkedin.png" width="18" height="18" alt="LinkedIn">
+                    </a>
+                  </td>
+                </tr>
+              </table>
+
+              <table cellpadding="0" cellspacing="0" border="0" align="center" style="font-size:11px;line-height:1.4;">
+                <tr>
+                  <td align="center">Copyright © {year} Parkway Projects. All rights reserved.</td>
+                </tr>
+                <tr>
+                  <td align="center" style="padding-top:5px;">
+                    295 Herbert Macaulay Way, Yaba, Lagos State.
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" style="padding-top:5px;">
+                    Please send any feedback to
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" style="padding-top:5px;">
+                    <span style="color:#F9956B;">crm@parkway.ng</span>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

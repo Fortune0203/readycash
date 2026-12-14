@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration confirmed</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    a {
+      color: #379557;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f4f4;padding:20px 0;">
+    <tr>
+      <td align="center">
+
+        <table width="600" cellpadding="0" cellspacing="0" border="0" style="background-color:#ffffff;">
+
+          <!-- Banner Image -->
+          <tr>
+            <td>
+              <img
+                src="{baseurl}/storage/email_assets/programregistration.png"
+                alt="Registration confirmed"
+                width="600"
+                style="display:block;width:100%;height:auto;"
+              >
+            </td>
+          </tr>
+
+          <!-- Main Content -->
+          <tr>
+            <td style="padding:20px 30px;font-size:16px;line-height:1.6;color:#333;">
+              <p>Dear {name},</p>
+              <p>Thank you for registering for {program}. Your registration for {cooperative} is confirmed.</p>
+              <p>
+                <strong>Event details</strong><br>
+                <strong>Event:</strong> {program}<br>
+                <strong>Type:</strong> {type}<br>
+                <strong>Date:</strong> {date}<br>
+                <strong>Time:</strong> {time}<br>
+                <strong>Venue:</strong> {venue}{meetingLink}<br>
+                <strong>Fee:</strong> ₦{amount}<br>
+                <strong>Payment reference:</strong> {paymentReference}
+              </p>
+              <p>If you need any assistance or have questions,
+                please don't hesitate to reach out to our support team <span style="color:#379557;">{coop_support_phone}</span>, or
+                email <span style="color:#379557;">{coop_support_email}</span>. We are always happy to help.
+              </p>
+              <p>We look forward to seeing you.</p>
+              <p>Best regards,<br>Parkway Projects</p>
+
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="padding:30px 30px 24px;background-color:#F4F4F4;font-size:12px;color:#777;">
+
+              <!-- Logo + Social Icons -->
+              <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="left" style="vertical-align:middle;">
+                    <img
+                      src="{baseurl}/storage/email_assets/cfnlogo.png"
+                      alt="Co-operative Federation of Nigeria"
+                      width="150"
+                      style="display:block;height:auto;"
+                    >
+                  </td>
+
+                  <td align="right" style="vertical-align:middle;">
+                    <span style="margin:0 0 0 18px;display:inline-block;">
+                      <img src="{baseurl}/storage/email_assets/linkedin.png" width="20" height="20" alt="LinkedIn">
+                    </span>
+                    <span style="margin:0 0 0 18px;display:inline-block;">
+                      <img src="{baseurl}/storage/email_assets/x.png" width="20" height="20" alt="X">
+                    </span>
+                    <span style="margin:0 0 0 18px;display:inline-block;">
+                      <img src="{baseurl}/storage/email_assets/facebook.png" width="20" height="20" alt="Facebook">
+                    </span>
+                    <span style="margin:0 0 0 18px;display:inline-block;">
+                      <img src="{baseurl}/storage/email_assets/instagram.png" width="20" height="20" alt="Instagram">
+                    </span>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Divider -->
+              <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:20px 0;">
+                <tr>
+                  <td style="border-top:1px solid #ddd;font-size:0;line-height:0;">&nbsp;</td>
+                </tr>
+              </table>
+
+              <table width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:12px;line-height:1.6;color:#888;">
+                <tr>
+                  <td align="center">Copyright © {year} Co-operative Federation of Nigeria, All rights reserved.</td>
+                </tr>
+                <tr>
+                  <td align="center">Lagos State, Nigeria.</td>
+                </tr>
+                <tr>
+                  <td align="center" style="padding-top:14px;">Please send any feedback to</td>
+                </tr>
+                <tr>
+                  <td align="center">
+                    <a href="mailto:{cfn_email}" style="color:#379557;text-decoration:underline;">{cfn_email}</a>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
